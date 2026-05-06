@@ -1,0 +1,14 @@
+# Core UI
+streamlit>=1.28.0,<2.0
+
+# YouTube handling
+yt-dlp>=2023.10.7
+
+# Transcription
+openai-whisper>=20231117
+
+# API communication
+requests>=2.31.0
+
+# Utilities
+python-dotenv>=1.0.0
